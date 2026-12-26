@@ -1,2 +1,6 @@
-# GDrive-API-Homepage
-Homepage for Google Drive sync with the api with rclone (required url for the app event though it's private)
+# rclone OAuth Client
+
+Personal OAuth client for `rclone` Google Drive sync.
+
+## Privacy Policy
+This personal application accesses only the user's Google Drive via `rclone` and does not collect, store, or share data with third parties.
